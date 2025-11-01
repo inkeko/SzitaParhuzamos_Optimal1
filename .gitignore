@@ -1,0 +1,8 @@
+# IDE settings
+.vscode/
+
+# Build artifacts
+*.exe
+
+# Runtime output
+*.csv
